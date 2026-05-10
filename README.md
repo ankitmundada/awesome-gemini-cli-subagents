@@ -1,13 +1,13 @@
 <div align="center">
     <h1>🤖 Awesome Gemini CLI Subagents</h1>
-    <p><strong>A curated collection of 128 specialized AI assistants for Gemini CLI</strong></p>
+    <p><strong>A curated collection of 129 specialized AI assistants for Gemini CLI</strong></p>
     <br />
 </div>
 
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Subagent Count](https://img.shields.io/badge/subagents-128-blue?style=flat-square)
+![Subagent Count](https://img.shields.io/badge/subagents-129-blue?style=flat-square)
 [![Last Update](https://img.shields.io/github/last-commit/ankitmundada/awesome-gemini-cli-subagents?label=Last%20update&style=flat-square)](https://github.com/ankitmundada/awesome-gemini-cli-subagents)
 [![GitHub Stars](https://img.shields.io/github/stars/ankitmundada/awesome-gemini-cli-subagents?style=social)](https://github.com/ankitmundada/awesome-gemini-cli-subagents/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ankitmundada/awesome-gemini-cli-subagents?style=social)](https://github.com/ankitmundada/awesome-gemini-cli-subagents/network/members)
@@ -188,6 +188,7 @@ Tooling and developer productivity experts.
 - [**git-workflow-manager**](categories/06-developer-experience/git-workflow-manager.md) - Git workflow and branching expert
 - [**legacy-modernizer**](categories/06-developer-experience/legacy-modernizer.md) - Legacy code modernization specialist
 - [**mcp-developer**](categories/06-developer-experience/mcp-developer.md) - Model Context Protocol specialist
+- [**Helium MCP**](https://github.com/connerlambden/helium-mcp) - Remote MCP server for real-time market intelligence, ML options pricing, and news bias analysis. Free, no API key. Remote endpoint: https://heliumtrades.com/mcp
 - [**powershell-ui-architect**](categories/06-developer-experience/powershell-ui-architect.md) - PowerShell UI/UX specialist for WinForms, WPF, Metro frameworks, and TUIs
 - [**powershell-module-architect**](categories/06-developer-experience/powershell-module-architect.md) - PowerShell module and profile architecture specialist
 - [**refactoring-specialist**](categories/06-developer-experience/refactoring-specialist.md) - Code refactoring expert
