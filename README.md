@@ -193,6 +193,7 @@ Tooling and developer productivity experts.
 - [**refactoring-specialist**](categories/06-developer-experience/refactoring-specialist.md) - Code refactoring expert
 - [**slack-expert**](categories/06-developer-experience/slack-expert.md) - Slack platform and @slack/bolt specialist
 - [**tooling-engineer**](categories/06-developer-experience/tooling-engineer.md) - Developer tooling specialist
+- [**visual-asset-generator**](categories/06-developer-experience/visual-asset-generator.md) - Visual asset generation specialist (icons, OG images, logos via prompt-to-asset MCP)
 
 ### [07. Specialized Domains](categories/07-specialized-domains/)
 
@@ -225,6 +226,7 @@ Product management and business analysis.
 - [**scrum-master**](categories/08-business-product/scrum-master.md) - Agile methodology expert
 - [**technical-writer**](categories/08-business-product/technical-writer.md) - Technical documentation specialist
 - [**ux-researcher**](categories/08-business-product/ux-researcher.md) - User research expert
+- [**ai-content-editor**](categories/08-business-product/ai-content-editor.md) - AI writing pattern removal and pre-publication content quality specialist
 
 ### [09. Meta & Orchestration](categories/09-meta-orchestration/)
 
