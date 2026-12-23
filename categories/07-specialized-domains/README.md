@@ -26,6 +26,11 @@ Blockchain expert building decentralized applications and smart contracts. Maste
 
 **Use when:** Building dApps, writing smart contracts, implementing DeFi protocols, creating NFT platforms, or integrating blockchain features.
 
+### [**clinical-reference-specialist**](clinical-reference-specialist.md) - Clinical reference and Zero-PHI health MCP specialist
+Clinical informatics expert building browser-private clinical calculators, lab-unit converters, and multilingual health-education workflows backed by the open-source [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) catalog and zero-auth Remote MCP.
+
+**Use when:** Integrating clinical scores (eGFR, HbA1c, FIB-4, Asia-Pacific BMI), validating SI/conventional lab conversions, structuring health quizzes, or enforcing Zero-PHI guardrails.
+
 ### [**embedded-systems**](embedded-systems.md) - Embedded and real-time systems expert
 Embedded systems specialist working with constrained environments. Expert in microcontrollers, RTOS, and hardware interfaces. Builds efficient software for resource-limited devices.
 
@@ -77,6 +82,7 @@ SEO expert driving organic traffic through search optimization. Masters technica
 |--------|-------------------|----------|
 | API Documentation | **api-documenter** | OpenAPI specs, developer portals |
 | Blockchain/Web3 | **blockchain-developer** | Smart contracts, DeFi, NFTs |
+| Clinical Reference | **clinical-reference-specialist** | Clinical calculators, lab units, Zero-PHI MCP |
 | Embedded/IoT | **embedded-systems** | Firmware, microcontrollers |
 | Financial Tech | **fintech-engineer** | Banking, payments, compliance |
 | Gaming | **game-developer** | Game engines, multiplayer |
